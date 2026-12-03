@@ -1,0 +1,4 @@
+class tuplex:
+    ...
+tuplex[3:5]
+tuplex[:6]

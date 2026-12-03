@@ -1,0 +1,5 @@
+class tuple1:
+    ...
+tuple1[0]
+tuple1[3]
+tuple1[-1]

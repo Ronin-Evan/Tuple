@@ -1,0 +1,2 @@
+string_tuple = ('Jessa', 'Emma', 'Kelly')
+print(string_tuple)
